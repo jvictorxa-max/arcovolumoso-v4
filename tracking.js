@@ -16,7 +16,7 @@
   var params = new URLSearchParams(window.location.search);
   var keep = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'];
 
-  document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(a){
+  document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){
     try {
       var url = new URL(a.href);
       keep.forEach(function(k){
